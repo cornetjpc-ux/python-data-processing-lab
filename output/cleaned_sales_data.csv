@@ -1,0 +1,12 @@
+order_id,customer_name,product_category,quantity,price,order_date,region,total_sales,order_month
+1001,Alice Johnson,Electronics,2.0,499.99,2026-01-05,North,999.98,2026-01
+1002,Bob Smith,Furniture,1.0,899.5,2026-01-06,South,899.5,2026-01
+1003,Carla Gomez,Office Supplies,5.0,12.99,2026-01-07,East,64.95,2026-01
+1004,David Lee,Electronics,1.0,1299.0,2026-01-08,West,1299.0,2026-01
+1005,Eva Brown,Furniture,1.0,450.0,2026-01-09,North,450.0,2026-01
+1006,Frank White,Office Supplies,10.0,8.5,2026-01-10,South,85.0,2026-01
+1007,Grace Kim,Electronics,3.0,499.99,2026-01-11,East,1499.97,2026-01
+1008,Henry Adams,Furniture,2.0,700.0,2026-01-12,West,1400.0,2026-01
+1009,Ivy Wilson,Office Supplies,4.0,15.75,2026-01-13,North,63.0,2026-01
+1010,Jack Miller,Electronics,1.0,999.99,2026-01-14,South,999.99,2026-01
+1012,Liam Scott,Office Supplies,6.0,11.25,2026-01-16,West,67.5,2026-01

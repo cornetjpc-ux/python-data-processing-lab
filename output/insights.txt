@@ -1,0 +1,19 @@
+Business Insights
+=================
+
+Total Orders: 11
+Total Revenue: $7,828.89
+Average Order Value: $711.72
+
+Sales by Region:
+region
+West     2766.50
+South    1984.49
+East     1564.92
+North    1512.98
+
+Sales by Product Category:
+product_category
+Electronics        4798.94
+Furniture          2749.50
+Office Supplies     280.45
