@@ -143,7 +143,32 @@ def save_insights(df, output_path):
         file.write("Sales by Product Category:\n")
         file.write(sales_by_category.to_string())
         file.write("\n")
+
+def save_insights(df, output_path):
+    """
+    Save business insights to a text file.
+    """
+    total_revenue = df["total_sales"].sum()
+    average_order_value = df["total_sales"].mean()
+    total_orders = df["order_id"].nunique()
  
+    sales_by_region = df.groupby("region")["total_sales"].sum().sort_values(ascending=False)
+    sales_by_category = df.groupby("product_category")["total_sales"].sum().sort_values(ascending=False)
+ 
+    with open(output_path, "w") as file:
+        file.write("Business Insights\n")
+        file.write("=================\n\n")
+        file.write(f"Total Orders: {total_orders}\n")
+        file.write(f"Total Revenue: ${total_revenue:,.2f}\n")
+        file.write(f"Average Order Value: ${average_order_value:,.2f}\n\n")
+ 
+        file.write("Sales by Region:\n")
+        file.write(sales_by_region.to_string())
+        file.write("\n\n")
+ 
+        file.write("Sales by Product Category:\n")
+        file.write(sales_by_category.to_string())
+        file.write("\n") 
  
 def main():
     parser = argparse.ArgumentParser(description="Clean and analyze a sales CSV dataset.")
@@ -172,6 +197,7 @@ def main():
     analyze_data(transformed_df)
  
     save_cleaned_data(transformed_df, args.output)
+    save_insights(transformed_df, "output/insights.txt")
  
  
 if __name__ == "__main__":
